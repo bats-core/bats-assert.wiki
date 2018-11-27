@@ -1,4 +1,4 @@
-## Migrating from [jasonkarns/bats-assert][] (ie, bats-assert v1.1.1 on npm)
+## Migrating from [jasonkarns/bats-assert][] (ie, v1.1.1)
 
 ### flunk
 
