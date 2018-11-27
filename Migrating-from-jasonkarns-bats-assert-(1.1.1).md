@@ -1,8 +1,8 @@
-## Migrating from [jasonkarns/bats-assert](https://github.com/jasonkarns/bats-assert) (ie, bats-assert v1.1.1 on npm)
+## Migrating from [jasonkarns/bats-assert][] (ie, bats-assert v1.1.1 on npm)
 
 ### flunk
 
-Replace with [`fail`][fail].
+Replace with [`fail`][fail] (from [bats-support][]).
 
 ### assert
 
@@ -74,7 +74,8 @@ If merely checking for line existence (no line number argument), no change; comp
 
 If asserting against a particular line number with the optional line number argument, replace: `refute_line N foo` with [`refute_line --index N foo`][refute_line_index].
 
-
+[jasonkarns/bats-assert]: https://github.com/jasonkarns/bats-assert
+[bats-support]: https://github.com/jasonkarns/bats-support
 [fail]: https://github.com/jasonkarns/bats-support#fail
 [assert]: https://github.com/jasonkarns/bats-assert-1#assert
 [refute]: https://github.com/jasonkarns/bats-assert-1#refute
